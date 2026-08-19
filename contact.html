@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact-page</title>
+    <link rel="stylesheet" href="garden.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <p class="nav-title">הגינה של מיכל</p>
+      <ul class="nav-links">
+        <li>
+          <a href="http://localhost:3000/home">בית</a>
+        </li>
+        <li>
+          <a href="http://localhost:3000/contact" class="active">צור קשר</a>
+        </li>
+      </ul>
+    </nav>
+
+    <main class="main">
+      <header class="main-header">
+        <h1 class="main-title">נשמח לשמוע מכם</h1>
+        <p class="main-par">
+          שאלות על טיפול בצמחים, הזמנות ומשלוחים - כל התשובות כאן
+        </p>
+      </header>
+      <section class="details box">
+        <h3>מגיעים אלינו</h3>
+        <div class="info-boxes">
+          <div class="info-box inner-box">
+            <p class="info-title">כתובת</p>
+            <p class="info-content">רחוב הגפן 12</p>
+          </div>
+          <div class="info-box inner-box">
+            <p class="info-title">שעות פתיחה</p>
+            <p class="info-content">א-ה 09:00-19:00</p>
+          </div>
+          <div class="info-box inner-box">
+            <p class="info-title">שישי</p>
+            <p class="info-content">09:00-14:00</p>
+          </div>
+          <div class="info-box inner-box">
+            <p class="info-title">טלפון</p>
+            <p class="info-content">03-1234567</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="box">
+        <h3>השאירו פרטים ונחזור אליכם</h3>
+        <p>
+          מתלבטים איזה צמח מתאים לבית שלכם? מלאו את הפרטים ואחת המומחיות שלנו
+          תחזור אליכם עם המלצה אישית
+        </p>
+        <div class="form">
+          <form action="http://localhost:3000/contact" method="post">
+            <section class="form-boxes">
+              <div class="form-box">
+                <label for="fullName">שם מלא</label>
+                <input
+                  class="inner-box"
+                  type="text"
+                  name="fullName"
+                  id="fullName"
+                  placeholder="לדוגמה: מיכל כהן"
+                  required
+                />
+              </div>
+
+              <div class="form-box">
+                <label for="email">אימייל לחזרה</label>
+                <input
+                  class="inner-box"
+                  type="email"
+                  name="email"
+                  id="email"
+                  placeholder="you@example.com"
+                  required
+                />
+              </div>
+
+              <div class="form-box">
+                <label for="subject">איך נוכל לעזור?</label>
+                <select class="inner-box" name="subject" id="subject" required>
+                  <option value="general question">שאלה כללית</option>
+                  <option value="shipping and returns">משלוחים והחזרות</option>
+                  <option value="recommendations">המלצות</option>
+                </select>
+              </div>
+
+              <div class="form-box">
+                <label for="tell-us">ספרו לנו קצת</label>
+                <textarea
+                  class="inner-box"
+                  name="tell-us"
+                  id="tell-us"
+                  required
+                  rows="4"
+                  style="resize: vertical"
+                ></textarea>
+              </div>
+            </section>
+
+            <button class="btn send-btn" type="submit">שליחת הפנייה</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="garden-footer">
+      <ul class="footer-links">
+        <li class="footer-home">
+          <a href="http://localhost:3000/home">בית</a>
+        </li>
+        <li class="footer-contact">
+          <a href="http://localhost:3000/contact">צור קשר</a>
+        </li>
+      </ul>
+      <p>הגינה של מיכל - עם אהבה, מים אור ושמש</p>
+    </footer>
+  </body>
+</html>
